@@ -1,3 +1,3 @@
-<p>The competitor ToDoList app has a high score in performance, user also will be having difficulty searching for this website, issue on where ids are not unique might have a chance to break down the app, however security is a major concern and need to be taken into action immediately.
+<p>The competitor ToDoList app has a low score overall, user also will be having difficulty searching for this website, issue on where ids are not unique might have a chance to break down the app, however security is a major concern and need to be taken into action immediately.
 <br />
 Our ToDoList app is fast to load, clean and simple to use. Performance and best practices also results higher than the competitor app, however user may have difficulty using this app as in switching devices, nowadays we have so many consoles around us and accessibility to use them across all consoles are necessary.</p>
