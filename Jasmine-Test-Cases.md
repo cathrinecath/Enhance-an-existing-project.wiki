@@ -1,3 +1,5 @@
+<img src="https://cathrinecath.github.io/Enhance-an-existing-project/todo-list-app/images/Screenshot_2019-04-20%20Jasmine%20Spec%20Runner.png" alt="jasmine test cases result" />
+
 <h2>Controller</h2>
 <p><strong>Should show entries on start-up</strong> <i>line #62</i> <br />
 Making a new variable, setting the view and expecting it to show in the view.</p>
