@@ -2,8 +2,11 @@
 
  [Summary](Introduction)
 
+# Model View Controller
+ [Basic Structure and Details](Model-View-Controller)
+
 # Errors
- [Bugs and solution](Bugs-and-solution)		
+ [Bugs and Solution](Bugs-and-solution)		
 
 # Test cases
  [Jasmine Test Cases](Jasmine-Test-Cases)		
